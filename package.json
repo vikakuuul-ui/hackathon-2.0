@@ -1,18 +1,1 @@
-{
-  "name": "wfm-mvp",
-  "version": "0.3.0",
-  "private": true,
-  "type": "module",
-  "scripts": {
-    "dev": "node server.mjs",
-    "start": "node server.mjs",
-    "test": "node --test"
-  },
-  "engines": {
-    "node": ">=22"
-  },
-  "dependencies": {
-    "express": "^4.21.2",
-    "xlsx": "^0.18.5"
-  }
-}
+{"name":"wfm","version":"0.3.0","private":true,"type":"module","engines":{"node":">=22.13.0"},"scripts":{"start":"node server.mjs","dev":"node server.mjs","check":"node --check server.mjs"}}
